@@ -12,8 +12,7 @@ Groups(CRUD)
 Events(CRU)
 
 ## Redux State Shape: 
-`
-store = {
+`store = {
   session: {},
   groups: {
     allGroups: {
@@ -57,8 +56,6 @@ store = {
       
     },
   },
-};
-`
-
+};`
 
 
