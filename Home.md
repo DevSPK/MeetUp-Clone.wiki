@@ -12,6 +12,7 @@ Groups(CRUD)
 Events(CRU)
 
 ## Redux State Shape: 
+`
 store = {
   session: {},
   groups: {
@@ -53,13 +54,11 @@ store = {
         venueData,
       },
       EventImages: [imagesData],
-      // These would be extra features, not required for your first 2 CRUD features
-      Members: [membersData],
-      Attendees: [attendeeData],
+      
     },
   },
 };
-
+`
 
 
 
