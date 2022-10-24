@@ -5,7 +5,7 @@
 ## Project Name: TreffenKlon
 
 ## API Docs and DataBase schema
-https://github.com/DevSPK/MeetUp-Clone/blob/main/backend/README.md
+[Database Schema and API documentation](https://github.com/DevSPK/MeetUp-Clone/blob/main/backend/README.md)
 
 ## Features:
 Groups(CRUD)
