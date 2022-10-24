@@ -1,4 +1,4 @@
-## Redux State Shape: 
+
 ```js
 store = {
   session: {},
